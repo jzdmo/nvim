@@ -116,14 +116,14 @@ require( "lazy" ).setup(
 		---- plugins here ----
 		spec = { 
 		
-            -- gruvbox color theme --
-            { 
-                "ellisonleao/gruvbox.nvim",
+		    -- gruvbox color theme --
+		    { 
+			"ellisonleao/gruvbox.nvim",
 
-                priority = 1000 , 
-                config = true, 
-                opts = ...
-            }
+			priority = 1000 , 
+			config = true, 
+			opts = ...
+		    },
 
 			-- Treesitter --
 			{
