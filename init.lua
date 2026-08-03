@@ -206,7 +206,12 @@ require( "lazy" ).setup(
 
 		},
 		
+
 		---- settings here ----
+        --
+        -- colorscheme for installing plugins
+        install = { colorscheme = { "retrobox" } },
+
 		-- automatically check for updates
 		checker = { enabled = true },
 	}
